@@ -1,0 +1,33 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.site-header,
+.site-footer {
+  background-color: #17324d;
+  color: #fff;
+  padding: 1rem 1.25rem;
+}
+
+.site-header a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header a:hover,
+.site-header a:focus {
+  text-decoration: underline;
+}
+
+.status-message {
+  min-height: 1.5rem;
+}
+
+#movie-list tr {
+  cursor: pointer;
+}
+
+#movie-list tr.danger > * {
+  background-color: #f8d7da;
+  color: #58151c;
+}
